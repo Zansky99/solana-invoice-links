@@ -1,0 +1,20 @@
+{
+  "id": "INV-20261211-2HDN",
+  "merchant_wallet": "HJCwUQcrgSL5FvPPyCqypNLFkGWXrnmG4tawAFKwCKB7",
+  "merchant_name": "Asel Studio",
+  "customer_name": "Budi (Jakarta)",
+  "description": "Logo design \u2014 final delivery",
+  "fiat_currency": "idr",
+  "fiat_amount": "500000",
+  "usdc_amount": "27.138338",
+  "usdc_rate_in_fiat": "18424.12",
+  "sol_equivalent": "0.471001",
+  "reference": "GbCHV4xgPq8RJz1xWp3rWSMZZBhrky28PgSY51YNSDJZ",
+  "created_at": 1796968348,
+  "expires_at": 1797573148,
+  "status": "unpaid",
+  "received_micro": 0,
+  "receipts": [],
+  "last_checked_at": 1796968354,
+  "demo": true
+}
